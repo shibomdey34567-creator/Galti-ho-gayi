@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to right, #1f1c2c, #928dab);
+  color: white;
+  text-align: center;
+}
+
+.container {
+  padding: 60px 20px;
+  max-width: 700px;
+  margin: auto;
+}
+
+h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 1.7;
+  font-size: 18px;
+  margin: 15px 0;
+}
+
+button {
+  margin-top: 30px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: #ff758c;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff5c7a;
+}
+
+.hidden {
+  display: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>I’m Sorry ❤️</h1>
+
+  <p>
+    I know I messed up. Not just in words, but in how I made you feel.
+  </p>
+
+  <p>
+    I’m not here to argue or explain anything.  
+    I just want to say I’m truly sorry.
+  </p>
+
+  <p>
+    These last few days haven’t felt right at all.  
+    Not talking to you properly… it doesn’t feel like me.
+  </p>
+
+  <p>
+    You matter to me more than my ego ever will.  
+    And I hate that I made you feel otherwise.
+  </p>
+
+  <p>
+    I’m not expecting everything to be okay instantly.  
+    I just hope we don’t give up on something that meant so much.
+  </p>
+
+  <button onclick="showMessage()">One more thing</button>
+
+  <p id="extra" class="hidden">
+    No pressure. No expectations.  
+    I just… still care about you. A lot.
+  </p>
+
+</div>
+
+<script>
+function showMessage() {
+  document.getElementById("extra").style.display = "block";
+}
+</script>
+
+</body>
+</html>
